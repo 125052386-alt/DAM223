@@ -13,28 +13,22 @@ import {
 
 export default function App() {
 
-  // Splash Screen
   const [loading, setLoading] = useState(true);
 
-  // Simulación de guardado
   const [guardando, setGuardando] = useState(false);
 
-  // Inputs
   const [titulo, setTitulo] = useState('');
   const [autor, setAutor] = useState('');
   const [genero, setGenero] = useState('');
 
-  // Lista de libros
   const [libros, setLibros] = useState([]);
 
-  // Splash de 2 segundos
   useEffect(() => {
     setTimeout(() => {
       setLoading(false);
     }, 2000);
   }, []);
 
-  // Simulación del Splash
   if (loading) {
     return (
       <SafeAreaView style={{ flex: 1 }}>
@@ -88,10 +82,8 @@ export default function App() {
       return;
     }
 
-    // Muestra el indicador
     setGuardando(true);
 
-    // Espera 4 segundos
     setTimeout(() => {
 
       const nuevoLibro = {
